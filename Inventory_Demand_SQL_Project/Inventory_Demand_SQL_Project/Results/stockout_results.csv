@@ -1,0 +1,366 @@
+product_id,product_name,outlet_id,outlet_name,stockout_days
+14,Classic Veg Burger,8,Cloud Kitchen 08,9
+33,Mango Shake,10,Cloud Kitchen 10,8
+2,Veg Biryani,12,Cloud Kitchen 12,8
+18,Cheese Burger,12,Cloud Kitchen 12,8
+40,Ice Cream,3,Cloud Kitchen 03,7
+19,Double Patty Burger,5,Cloud Kitchen 05,7
+24,Fried Rice,6,Cloud Kitchen 06,7
+30,Corn Sandwich,10,Cloud Kitchen 10,7
+3,Paneer Biryani,11,Cloud Kitchen 11,7
+22,Manchurian,4,Cloud Kitchen 04,6
+40,Ice Cream,10,Cloud Kitchen 10,6
+6,Mushroom Biryani,12,Cloud Kitchen 12,6
+37,Chocolate Brownie,12,Cloud Kitchen 12,6
+3,Paneer Biryani,1,Cloud Kitchen 01,5
+2,Veg Biryani,2,Cloud Kitchen 02,5
+7,Mini Biryani,2,Cloud Kitchen 02,5
+30,Corn Sandwich,2,Cloud Kitchen 02,5
+14,Classic Veg Burger,3,Cloud Kitchen 03,5
+25,Spring Rolls,3,Cloud Kitchen 03,5
+41,Chocolate Mousse,3,Cloud Kitchen 03,5
+11,Corn Cheese Pizza,4,Cloud Kitchen 04,5
+35,Fresh Lime,4,Cloud Kitchen 04,5
+28,Paneer Sandwich,6,Cloud Kitchen 06,5
+42,French Fries,6,Cloud Kitchen 06,5
+46,Potato Wedges,6,Cloud Kitchen 06,5
+13,Classic Cheese Pizza,7,Cloud Kitchen 07,5
+16,Paneer Burger,7,Cloud Kitchen 07,5
+21,Schezwan Rice,7,Cloud Kitchen 07,5
+17,Crispy Burger,8,Cloud Kitchen 08,5
+39,Cheesecake,8,Cloud Kitchen 08,5
+12,Peri Peri Pizza,9,Cloud Kitchen 09,5
+20,Veg Hakka Noodles,9,Cloud Kitchen 09,5
+25,Spring Rolls,9,Cloud Kitchen 09,5
+22,Manchurian,10,Cloud Kitchen 10,5
+17,Crispy Burger,11,Cloud Kitchen 11,5
+20,Veg Hakka Noodles,12,Cloud Kitchen 12,5
+2,Veg Biryani,1,Cloud Kitchen 01,4
+5,Hyderabadi Biryani,1,Cloud Kitchen 01,4
+13,Classic Cheese Pizza,1,Cloud Kitchen 01,4
+36,Iced Tea,1,Cloud Kitchen 01,4
+5,Hyderabadi Biryani,2,Cloud Kitchen 02,4
+23,Chilli Paneer,2,Cloud Kitchen 02,4
+6,Mushroom Biryani,3,Cloud Kitchen 03,4
+17,Crispy Burger,3,Cloud Kitchen 03,4
+23,Chilli Paneer,3,Cloud Kitchen 03,4
+34,Masala Chai,3,Cloud Kitchen 03,4
+44,Nachos,3,Cloud Kitchen 03,4
+25,Spring Rolls,4,Cloud Kitchen 04,4
+45,Onion Rings,4,Cloud Kitchen 04,4
+16,Paneer Burger,5,Cloud Kitchen 05,4
+20,Veg Hakka Noodles,5,Cloud Kitchen 05,4
+27,Club Sandwich,5,Cloud Kitchen 05,4
+44,Nachos,5,Cloud Kitchen 05,4
+6,Mushroom Biryani,6,Cloud Kitchen 06,4
+11,Corn Cheese Pizza,6,Cloud Kitchen 06,4
+13,Classic Cheese Pizza,6,Cloud Kitchen 06,4
+25,Spring Rolls,6,Cloud Kitchen 06,4
+1,Chicken Biryani,7,Cloud Kitchen 07,4
+17,Crispy Burger,7,Cloud Kitchen 07,4
+27,Club Sandwich,7,Cloud Kitchen 07,4
+44,Nachos,7,Cloud Kitchen 07,4
+34,Masala Chai,8,Cloud Kitchen 08,4
+43,Garlic Bread,8,Cloud Kitchen 08,4
+1,Chicken Biryani,9,Cloud Kitchen 09,4
+16,Paneer Burger,9,Cloud Kitchen 09,4
+20,Veg Hakka Noodles,11,Cloud Kitchen 11,4
+28,Paneer Sandwich,11,Cloud Kitchen 11,4
+37,Chocolate Brownie,11,Cloud Kitchen 11,4
+13,Classic Cheese Pizza,12,Cloud Kitchen 12,4
+33,Mango Shake,12,Cloud Kitchen 12,4
+40,Ice Cream,12,Cloud Kitchen 12,4
+15,Chicken Burger,1,Cloud Kitchen 01,3
+21,Schezwan Rice,1,Cloud Kitchen 01,3
+26,Grilled Sandwich,1,Cloud Kitchen 01,3
+38,Gulab Jamun,1,Cloud Kitchen 01,3
+41,Chocolate Mousse,1,Cloud Kitchen 01,3
+44,Nachos,1,Cloud Kitchen 01,3
+16,Paneer Burger,2,Cloud Kitchen 02,3
+17,Crispy Burger,2,Cloud Kitchen 02,3
+19,Double Patty Burger,2,Cloud Kitchen 02,3
+20,Veg Hakka Noodles,2,Cloud Kitchen 02,3
+21,Schezwan Rice,2,Cloud Kitchen 02,3
+29,Cheese Sandwich,2,Cloud Kitchen 02,3
+35,Fresh Lime,2,Cloud Kitchen 02,3
+41,Chocolate Mousse,2,Cloud Kitchen 02,3
+1,Chicken Biryani,3,Cloud Kitchen 03,3
+2,Veg Biryani,3,Cloud Kitchen 03,3
+20,Veg Hakka Noodles,3,Cloud Kitchen 03,3
+24,Fried Rice,3,Cloud Kitchen 03,3
+27,Club Sandwich,3,Cloud Kitchen 03,3
+39,Cheesecake,3,Cloud Kitchen 03,3
+4,Egg Biryani,4,Cloud Kitchen 04,3
+16,Paneer Burger,4,Cloud Kitchen 04,3
+18,Cheese Burger,4,Cloud Kitchen 04,3
+23,Chilli Paneer,4,Cloud Kitchen 04,3
+30,Corn Sandwich,4,Cloud Kitchen 04,3
+8,Margherita Pizza,5,Cloud Kitchen 05,3
+24,Fried Rice,5,Cloud Kitchen 05,3
+37,Chocolate Brownie,5,Cloud Kitchen 05,3
+41,Chocolate Mousse,5,Cloud Kitchen 05,3
+42,French Fries,5,Cloud Kitchen 05,3
+14,Classic Veg Burger,6,Cloud Kitchen 06,3
+19,Double Patty Burger,6,Cloud Kitchen 06,3
+26,Grilled Sandwich,6,Cloud Kitchen 06,3
+40,Ice Cream,6,Cloud Kitchen 06,3
+4,Egg Biryani,7,Cloud Kitchen 07,3
+7,Mini Biryani,7,Cloud Kitchen 07,3
+12,Peri Peri Pizza,7,Cloud Kitchen 07,3
+18,Cheese Burger,7,Cloud Kitchen 07,3
+24,Fried Rice,7,Cloud Kitchen 07,3
+15,Chicken Burger,8,Cloud Kitchen 08,3
+22,Manchurian,8,Cloud Kitchen 08,3
+25,Spring Rolls,8,Cloud Kitchen 08,3
+19,Double Patty Burger,9,Cloud Kitchen 09,3
+29,Cheese Sandwich,9,Cloud Kitchen 09,3
+33,Mango Shake,9,Cloud Kitchen 09,3
+35,Fresh Lime,9,Cloud Kitchen 09,3
+37,Chocolate Brownie,9,Cloud Kitchen 09,3
+2,Veg Biryani,10,Cloud Kitchen 10,3
+4,Egg Biryani,10,Cloud Kitchen 10,3
+13,Classic Cheese Pizza,10,Cloud Kitchen 10,3
+17,Crispy Burger,10,Cloud Kitchen 10,3
+27,Club Sandwich,10,Cloud Kitchen 10,3
+10,Paneer Tikka Pizza,11,Cloud Kitchen 11,3
+33,Mango Shake,11,Cloud Kitchen 11,3
+35,Fresh Lime,11,Cloud Kitchen 11,3
+43,Garlic Bread,11,Cloud Kitchen 11,3
+1,Chicken Biryani,12,Cloud Kitchen 12,3
+32,Lemon Soda,12,Cloud Kitchen 12,3
+38,Gulab Jamun,12,Cloud Kitchen 12,3
+43,Garlic Bread,12,Cloud Kitchen 12,3
+1,Chicken Biryani,1,Cloud Kitchen 01,2
+8,Margherita Pizza,1,Cloud Kitchen 01,2
+10,Paneer Tikka Pizza,1,Cloud Kitchen 01,2
+11,Corn Cheese Pizza,1,Cloud Kitchen 01,2
+18,Cheese Burger,1,Cloud Kitchen 01,2
+23,Chilli Paneer,1,Cloud Kitchen 01,2
+45,Onion Rings,1,Cloud Kitchen 01,2
+1,Chicken Biryani,2,Cloud Kitchen 02,2
+3,Paneer Biryani,2,Cloud Kitchen 02,2
+6,Mushroom Biryani,2,Cloud Kitchen 02,2
+8,Margherita Pizza,2,Cloud Kitchen 02,2
+10,Paneer Tikka Pizza,2,Cloud Kitchen 02,2
+11,Corn Cheese Pizza,2,Cloud Kitchen 02,2
+13,Classic Cheese Pizza,2,Cloud Kitchen 02,2
+14,Classic Veg Burger,2,Cloud Kitchen 02,2
+15,Chicken Burger,2,Cloud Kitchen 02,2
+28,Paneer Sandwich,2,Cloud Kitchen 02,2
+32,Lemon Soda,2,Cloud Kitchen 02,2
+33,Mango Shake,2,Cloud Kitchen 02,2
+39,Cheesecake,2,Cloud Kitchen 02,2
+45,Onion Rings,2,Cloud Kitchen 02,2
+8,Margherita Pizza,3,Cloud Kitchen 03,2
+12,Peri Peri Pizza,3,Cloud Kitchen 03,2
+22,Manchurian,3,Cloud Kitchen 03,2
+30,Corn Sandwich,3,Cloud Kitchen 03,2
+31,Cold Coffee,3,Cloud Kitchen 03,2
+33,Mango Shake,3,Cloud Kitchen 03,2
+45,Onion Rings,3,Cloud Kitchen 03,2
+5,Hyderabadi Biryani,4,Cloud Kitchen 04,2
+8,Margherita Pizza,4,Cloud Kitchen 04,2
+9,Farmhouse Pizza,4,Cloud Kitchen 04,2
+10,Paneer Tikka Pizza,4,Cloud Kitchen 04,2
+12,Peri Peri Pizza,4,Cloud Kitchen 04,2
+14,Classic Veg Burger,4,Cloud Kitchen 04,2
+24,Fried Rice,4,Cloud Kitchen 04,2
+27,Club Sandwich,4,Cloud Kitchen 04,2
+37,Chocolate Brownie,4,Cloud Kitchen 04,2
+38,Gulab Jamun,4,Cloud Kitchen 04,2
+41,Chocolate Mousse,4,Cloud Kitchen 04,2
+42,French Fries,4,Cloud Kitchen 04,2
+43,Garlic Bread,4,Cloud Kitchen 04,2
+1,Chicken Biryani,5,Cloud Kitchen 05,2
+2,Veg Biryani,5,Cloud Kitchen 05,2
+5,Hyderabadi Biryani,5,Cloud Kitchen 05,2
+9,Farmhouse Pizza,5,Cloud Kitchen 05,2
+11,Corn Cheese Pizza,5,Cloud Kitchen 05,2
+25,Spring Rolls,5,Cloud Kitchen 05,2
+30,Corn Sandwich,5,Cloud Kitchen 05,2
+32,Lemon Soda,5,Cloud Kitchen 05,2
+38,Gulab Jamun,5,Cloud Kitchen 05,2
+3,Paneer Biryani,6,Cloud Kitchen 06,2
+8,Margherita Pizza,6,Cloud Kitchen 06,2
+18,Cheese Burger,6,Cloud Kitchen 06,2
+27,Club Sandwich,6,Cloud Kitchen 06,2
+31,Cold Coffee,6,Cloud Kitchen 06,2
+33,Mango Shake,6,Cloud Kitchen 06,2
+5,Hyderabadi Biryani,7,Cloud Kitchen 07,2
+23,Chilli Paneer,7,Cloud Kitchen 07,2
+30,Corn Sandwich,7,Cloud Kitchen 07,2
+37,Chocolate Brownie,7,Cloud Kitchen 07,2
+40,Ice Cream,7,Cloud Kitchen 07,2
+46,Potato Wedges,7,Cloud Kitchen 07,2
+2,Veg Biryani,8,Cloud Kitchen 08,2
+3,Paneer Biryani,8,Cloud Kitchen 08,2
+20,Veg Hakka Noodles,8,Cloud Kitchen 08,2
+27,Club Sandwich,8,Cloud Kitchen 08,2
+11,Corn Cheese Pizza,9,Cloud Kitchen 09,2
+13,Classic Cheese Pizza,9,Cloud Kitchen 09,2
+14,Classic Veg Burger,9,Cloud Kitchen 09,2
+17,Crispy Burger,9,Cloud Kitchen 09,2
+26,Grilled Sandwich,9,Cloud Kitchen 09,2
+28,Paneer Sandwich,9,Cloud Kitchen 09,2
+32,Lemon Soda,9,Cloud Kitchen 09,2
+34,Masala Chai,9,Cloud Kitchen 09,2
+36,Iced Tea,9,Cloud Kitchen 09,2
+38,Gulab Jamun,9,Cloud Kitchen 09,2
+41,Chocolate Mousse,9,Cloud Kitchen 09,2
+1,Chicken Biryani,10,Cloud Kitchen 10,2
+3,Paneer Biryani,10,Cloud Kitchen 10,2
+5,Hyderabadi Biryani,10,Cloud Kitchen 10,2
+6,Mushroom Biryani,10,Cloud Kitchen 10,2
+10,Paneer Tikka Pizza,10,Cloud Kitchen 10,2
+15,Chicken Burger,10,Cloud Kitchen 10,2
+16,Paneer Burger,10,Cloud Kitchen 10,2
+25,Spring Rolls,10,Cloud Kitchen 10,2
+31,Cold Coffee,10,Cloud Kitchen 10,2
+37,Chocolate Brownie,10,Cloud Kitchen 10,2
+39,Cheesecake,10,Cloud Kitchen 10,2
+45,Onion Rings,10,Cloud Kitchen 10,2
+1,Chicken Biryani,11,Cloud Kitchen 11,2
+6,Mushroom Biryani,11,Cloud Kitchen 11,2
+11,Corn Cheese Pizza,11,Cloud Kitchen 11,2
+18,Cheese Burger,11,Cloud Kitchen 11,2
+24,Fried Rice,11,Cloud Kitchen 11,2
+27,Club Sandwich,11,Cloud Kitchen 11,2
+30,Corn Sandwich,11,Cloud Kitchen 11,2
+31,Cold Coffee,11,Cloud Kitchen 11,2
+40,Ice Cream,11,Cloud Kitchen 11,2
+44,Nachos,11,Cloud Kitchen 11,2
+45,Onion Rings,11,Cloud Kitchen 11,2
+46,Potato Wedges,11,Cloud Kitchen 11,2
+3,Paneer Biryani,12,Cloud Kitchen 12,2
+5,Hyderabadi Biryani,12,Cloud Kitchen 12,2
+7,Mini Biryani,12,Cloud Kitchen 12,2
+17,Crispy Burger,12,Cloud Kitchen 12,2
+35,Fresh Lime,12,Cloud Kitchen 12,2
+9,Farmhouse Pizza,1,Cloud Kitchen 01,1
+16,Paneer Burger,1,Cloud Kitchen 01,1
+17,Crispy Burger,1,Cloud Kitchen 01,1
+19,Double Patty Burger,1,Cloud Kitchen 01,1
+20,Veg Hakka Noodles,1,Cloud Kitchen 01,1
+25,Spring Rolls,1,Cloud Kitchen 01,1
+27,Club Sandwich,1,Cloud Kitchen 01,1
+28,Paneer Sandwich,1,Cloud Kitchen 01,1
+30,Corn Sandwich,1,Cloud Kitchen 01,1
+32,Lemon Soda,1,Cloud Kitchen 01,1
+34,Masala Chai,1,Cloud Kitchen 01,1
+35,Fresh Lime,1,Cloud Kitchen 01,1
+42,French Fries,1,Cloud Kitchen 01,1
+4,Egg Biryani,2,Cloud Kitchen 02,1
+18,Cheese Burger,2,Cloud Kitchen 02,1
+25,Spring Rolls,2,Cloud Kitchen 02,1
+34,Masala Chai,2,Cloud Kitchen 02,1
+38,Gulab Jamun,2,Cloud Kitchen 02,1
+42,French Fries,2,Cloud Kitchen 02,1
+43,Garlic Bread,2,Cloud Kitchen 02,1
+4,Egg Biryani,3,Cloud Kitchen 03,1
+5,Hyderabadi Biryani,3,Cloud Kitchen 03,1
+11,Corn Cheese Pizza,3,Cloud Kitchen 03,1
+16,Paneer Burger,3,Cloud Kitchen 03,1
+18,Cheese Burger,3,Cloud Kitchen 03,1
+26,Grilled Sandwich,3,Cloud Kitchen 03,1
+28,Paneer Sandwich,3,Cloud Kitchen 03,1
+29,Cheese Sandwich,3,Cloud Kitchen 03,1
+32,Lemon Soda,3,Cloud Kitchen 03,1
+35,Fresh Lime,3,Cloud Kitchen 03,1
+36,Iced Tea,3,Cloud Kitchen 03,1
+37,Chocolate Brownie,3,Cloud Kitchen 03,1
+6,Mushroom Biryani,4,Cloud Kitchen 04,1
+7,Mini Biryani,4,Cloud Kitchen 04,1
+15,Chicken Burger,4,Cloud Kitchen 04,1
+17,Crispy Burger,4,Cloud Kitchen 04,1
+19,Double Patty Burger,4,Cloud Kitchen 04,1
+29,Cheese Sandwich,4,Cloud Kitchen 04,1
+34,Masala Chai,4,Cloud Kitchen 04,1
+36,Iced Tea,4,Cloud Kitchen 04,1
+39,Cheesecake,4,Cloud Kitchen 04,1
+40,Ice Cream,4,Cloud Kitchen 04,1
+7,Mini Biryani,5,Cloud Kitchen 05,1
+15,Chicken Burger,5,Cloud Kitchen 05,1
+21,Schezwan Rice,5,Cloud Kitchen 05,1
+22,Manchurian,5,Cloud Kitchen 05,1
+29,Cheese Sandwich,5,Cloud Kitchen 05,1
+31,Cold Coffee,5,Cloud Kitchen 05,1
+33,Mango Shake,5,Cloud Kitchen 05,1
+45,Onion Rings,5,Cloud Kitchen 05,1
+46,Potato Wedges,5,Cloud Kitchen 05,1
+4,Egg Biryani,6,Cloud Kitchen 06,1
+7,Mini Biryani,6,Cloud Kitchen 06,1
+12,Peri Peri Pizza,6,Cloud Kitchen 06,1
+20,Veg Hakka Noodles,6,Cloud Kitchen 06,1
+38,Gulab Jamun,6,Cloud Kitchen 06,1
+39,Cheesecake,6,Cloud Kitchen 06,1
+41,Chocolate Mousse,6,Cloud Kitchen 06,1
+43,Garlic Bread,6,Cloud Kitchen 06,1
+3,Paneer Biryani,7,Cloud Kitchen 07,1
+6,Mushroom Biryani,7,Cloud Kitchen 07,1
+11,Corn Cheese Pizza,7,Cloud Kitchen 07,1
+20,Veg Hakka Noodles,7,Cloud Kitchen 07,1
+25,Spring Rolls,7,Cloud Kitchen 07,1
+26,Grilled Sandwich,7,Cloud Kitchen 07,1
+31,Cold Coffee,7,Cloud Kitchen 07,1
+33,Mango Shake,7,Cloud Kitchen 07,1
+38,Gulab Jamun,7,Cloud Kitchen 07,1
+39,Cheesecake,7,Cloud Kitchen 07,1
+41,Chocolate Mousse,7,Cloud Kitchen 07,1
+42,French Fries,7,Cloud Kitchen 07,1
+43,Garlic Bread,7,Cloud Kitchen 07,1
+4,Egg Biryani,8,Cloud Kitchen 08,1
+5,Hyderabadi Biryani,8,Cloud Kitchen 08,1
+6,Mushroom Biryani,8,Cloud Kitchen 08,1
+7,Mini Biryani,8,Cloud Kitchen 08,1
+13,Classic Cheese Pizza,8,Cloud Kitchen 08,1
+23,Chilli Paneer,8,Cloud Kitchen 08,1
+26,Grilled Sandwich,8,Cloud Kitchen 08,1
+31,Cold Coffee,8,Cloud Kitchen 08,1
+33,Mango Shake,8,Cloud Kitchen 08,1
+38,Gulab Jamun,8,Cloud Kitchen 08,1
+40,Ice Cream,8,Cloud Kitchen 08,1
+41,Chocolate Mousse,8,Cloud Kitchen 08,1
+45,Onion Rings,8,Cloud Kitchen 08,1
+2,Veg Biryani,9,Cloud Kitchen 09,1
+3,Paneer Biryani,9,Cloud Kitchen 09,1
+9,Farmhouse Pizza,9,Cloud Kitchen 09,1
+10,Paneer Tikka Pizza,9,Cloud Kitchen 09,1
+21,Schezwan Rice,9,Cloud Kitchen 09,1
+31,Cold Coffee,9,Cloud Kitchen 09,1
+40,Ice Cream,9,Cloud Kitchen 09,1
+42,French Fries,9,Cloud Kitchen 09,1
+43,Garlic Bread,9,Cloud Kitchen 09,1
+45,Onion Rings,9,Cloud Kitchen 09,1
+7,Mini Biryani,10,Cloud Kitchen 10,1
+11,Corn Cheese Pizza,10,Cloud Kitchen 10,1
+12,Peri Peri Pizza,10,Cloud Kitchen 10,1
+14,Classic Veg Burger,10,Cloud Kitchen 10,1
+24,Fried Rice,10,Cloud Kitchen 10,1
+26,Grilled Sandwich,10,Cloud Kitchen 10,1
+28,Paneer Sandwich,10,Cloud Kitchen 10,1
+29,Cheese Sandwich,10,Cloud Kitchen 10,1
+35,Fresh Lime,10,Cloud Kitchen 10,1
+38,Gulab Jamun,10,Cloud Kitchen 10,1
+2,Veg Biryani,11,Cloud Kitchen 11,1
+4,Egg Biryani,11,Cloud Kitchen 11,1
+5,Hyderabadi Biryani,11,Cloud Kitchen 11,1
+7,Mini Biryani,11,Cloud Kitchen 11,1
+13,Classic Cheese Pizza,11,Cloud Kitchen 11,1
+15,Chicken Burger,11,Cloud Kitchen 11,1
+16,Paneer Burger,11,Cloud Kitchen 11,1
+19,Double Patty Burger,11,Cloud Kitchen 11,1
+22,Manchurian,11,Cloud Kitchen 11,1
+25,Spring Rolls,11,Cloud Kitchen 11,1
+26,Grilled Sandwich,11,Cloud Kitchen 11,1
+39,Cheesecake,11,Cloud Kitchen 11,1
+41,Chocolate Mousse,11,Cloud Kitchen 11,1
+4,Egg Biryani,12,Cloud Kitchen 12,1
+15,Chicken Burger,12,Cloud Kitchen 12,1
+19,Double Patty Burger,12,Cloud Kitchen 12,1
+24,Fried Rice,12,Cloud Kitchen 12,1
+30,Corn Sandwich,12,Cloud Kitchen 12,1
+34,Masala Chai,12,Cloud Kitchen 12,1
+36,Iced Tea,12,Cloud Kitchen 12,1
+39,Cheesecake,12,Cloud Kitchen 12,1
+45,Onion Rings,12,Cloud Kitchen 12,1
+46,Potato Wedges,12,Cloud Kitchen 12,1

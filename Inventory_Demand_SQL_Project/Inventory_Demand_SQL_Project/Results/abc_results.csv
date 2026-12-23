@@ -1,0 +1,47 @@
+product_id,product_name,revenue,cumulative_percentage,abc_category
+6,Mushroom Biryani,450401.0,8.41,A
+2,Veg Biryani,367172.0,15.26,A
+3,Paneer Biryani,311250.0,21.07,A
+4,Egg Biryani,260442.0,25.93,A
+5,Hyderabadi Biryani,257418.0,30.73,A
+1,Chicken Biryani,164815.0,33.81,A
+7,Mini Biryani,159579.0,36.78,A
+24,Fried Rice,146231.0,39.51,A
+12,Peri Peri Pizza,135761.0,42.05,A
+35,Fresh Lime,132258.0,44.51,A
+16,Paneer Burger,131261.0,46.96,A
+14,Classic Veg Burger,130572.0,49.4,A
+46,Potato Wedges,129828.0,51.82,A
+38,Gulab Jamun,123786.0,54.13,A
+37,Chocolate Brownie,120743.0,56.39,A
+43,Garlic Bread,116064.0,58.55,A
+42,French Fries,114111.0,60.68,A
+15,Chicken Burger,109926.0,62.73,A
+28,Paneer Sandwich,109434.0,64.78,A
+25,Spring Rolls,105547.0,66.75,A
+8,Margherita Pizza,104346.0,68.69,A
+13,Classic Cheese Pizza,104346.0,70.64,A
+26,Grilled Sandwich,102090.0,72.55,A
+34,Masala Chai,91542.0,74.25,A
+40,Ice Cream,90885.0,75.95,A
+19,Double Patty Burger,88504.0,77.6,A
+29,Cheese Sandwich,88476.0,79.25,A
+17,Crispy Burger,76615.0,80.68,B
+31,Cold Coffee,76167.0,82.1,B
+11,Corn Cheese Pizza,75222.0,83.51,B
+20,Veg Hakka Noodles,72954.0,84.87,B
+30,Corn Sandwich,72198.0,86.22,B
+21,Schezwan Rice,68655.0,87.5,B
+27,Club Sandwich,66339.0,88.74,B
+22,Manchurian,65741.0,89.96,B
+44,Nachos,63544.0,91.15,B
+9,Farmhouse Pizza,59340.0,92.26,B
+33,Mango Shake,54145.0,93.27,B
+39,Cheesecake,53491.0,94.27,B
+23,Chilli Paneer,52632.0,95.25,C
+41,Chocolate Mousse,48633.0,96.15,C
+32,Lemon Soda,47343.0,97.04,C
+10,Paneer Tikka Pizza,41293.0,97.81,C
+18,Cheese Burger,40579.0,98.57,C
+36,Iced Tea,38709.0,99.29,C
+45,Onion Rings,38115.0,100.0,C

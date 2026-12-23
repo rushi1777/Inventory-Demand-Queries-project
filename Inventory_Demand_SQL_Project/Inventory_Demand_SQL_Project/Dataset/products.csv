@@ -1,0 +1,47 @@
+product_id,product_name,category_id,unit_price
+1,Chicken Biryani,1,119.0
+2,Veg Biryani,1,299.0
+3,Paneer Biryani,1,249.0
+4,Egg Biryani,1,189.0
+5,Hyderabadi Biryani,1,189.0
+6,Mushroom Biryani,1,329.0
+7,Mini Biryani,1,119.0
+8,Margherita Pizza,2,279.0
+9,Farmhouse Pizza,2,129.0
+10,Paneer Tikka Pizza,2,119.0
+11,Corn Cheese Pizza,2,199.0
+12,Peri Peri Pizza,2,349.0
+13,Classic Cheese Pizza,2,279.0
+14,Classic Veg Burger,3,279.0
+15,Chicken Burger,3,279.0
+16,Paneer Burger,3,299.0
+17,Crispy Burger,3,199.0
+18,Cheese Burger,3,119.0
+19,Double Patty Burger,3,299.0
+20,Veg Hakka Noodles,4,189.0
+21,Schezwan Rice,4,199.0
+22,Manchurian,4,169.0
+23,Chilli Paneer,4,129.0
+24,Fried Rice,4,349.0
+25,Spring Rolls,4,299.0
+26,Grilled Sandwich,5,249.0
+27,Club Sandwich,5,189.0
+28,Paneer Sandwich,5,299.0
+29,Cheese Sandwich,5,219.0
+30,Corn Sandwich,5,189.0
+31,Cold Coffee,6,189.0
+32,Lemon Soda,6,129.0
+33,Mango Shake,6,119.0
+34,Masala Chai,6,219.0
+35,Fresh Lime,6,329.0
+36,Iced Tea,6,99.0
+37,Chocolate Brownie,7,329.0
+38,Gulab Jamun,7,299.0
+39,Cheesecake,7,149.0
+40,Ice Cream,7,249.0
+41,Chocolate Mousse,7,129.0
+42,French Fries,8,279.0
+43,Garlic Bread,8,279.0
+44,Nachos,8,169.0
+45,Onion Rings,8,99.0
+46,Potato Wedges,8,349.0
