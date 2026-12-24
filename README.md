@@ -53,9 +53,8 @@ Inventory_Demand_SQL_Project/
 │   ├── 07_cohort_analysis.sql
 │   └── 08_additional_analysis.sql
 ├── Results/
-├── cloud_kitchen.db
 ├── schema_diagram.png
-├── Final_Project_Report.docx
+├── Inventory & Demand Queries report.pdf
 └── README.md
 ```
 
